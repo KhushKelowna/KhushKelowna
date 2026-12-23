@@ -5,6 +5,8 @@ These days I build **AI-first QA** workflows with [Claude Code](https://claude.c
 AI that designs test cases, writes automation PRs and heals broken locators, with a human
 reviewing what matters.
 
+**[See my portfolio](https://khushkelowna.github.io/)**: five projects, each with a one-minute story and a live demo.
+
 ## AI-first QA lab
 
 Three public projects that work together. Every requirement, test case and test is traced end to end.
